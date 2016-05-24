@@ -1,0 +1,3 @@
+Welcome to the cbtf-argonavis wiki!
+
+This project incorporates the Argo Navis Technologies, LLC contributions to the CBTF project.  This project consists of support for building performance tools based on the CBTF baseline project (CBTF: https://github.com/OpenSpeedShop/cbtf).  These contributions include a CUDA collection mechanism which uses the NVIDIA CUDA and CUPTI interfaces to report performance information about a CUDA application.
